@@ -38,23 +38,17 @@ body {
 }
 
 body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    pointer-events: none;
-    background: transparent;
-    opacity: 1;
+    content: none;
 }
 
 body::after {
     content: "";
     position: fixed;
-    inset: -40px;
+    inset: 0;
     pointer-events: none;
-    background-image: radial-gradient(rgba(23, 20, 18, 0.04) 0.6px, transparent 0.6px);
-    background-size: 14px 14px;
-    opacity: 0.13;
-    transform: rotate(-1deg);
+    background-image: radial-gradient(rgba(23, 20, 18, 0.068) 0.98px, transparent 0.98px);
+    background-size: 28px 28px;
+    opacity: 1;
 }
 
 .page {
